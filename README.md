@@ -3,6 +3,7 @@
 [![Nature Communications](https://img.shields.io/badge/Nature%20Communications-Published-000000.svg)](https://www.nature.com/articles/s41467-026-74175-w)
 [![arXiv](https://img.shields.io/badge/arXiv-2508.16569-b31b1b.svg)](https://arxiv.org/abs/2508.16569)
 [![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/taoyh/RenalCLIP)
+[![Project Website](https://img.shields.io/badge/Project-Website-008575.svg)](http://renalclip.miccai.cloud/)
 
 🎉 **RenalCLIP has been published in [Nature Communications](https://www.nature.com/articles/s41467-026-74175-w)!**
 
